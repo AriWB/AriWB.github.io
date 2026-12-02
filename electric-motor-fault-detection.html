@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering projects and research by Ariyeh Weissman-Bennett, a fourth-year Mechanical Engineering student at UMass Amherst."><title>Electric Motor Fault Detection | Ariyeh Weissman-Bennett</title><link rel="stylesheet" href="styles.css?v=3"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="index.html">AWB<span>Mechanical Engineering</span></a><nav aria-label="Main navigation"><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="index.html#skills">Skills</a><a href="ariyeh-weissman-bennett-resume.pdf">Resume →</a><a href="index.html#contact">Contact</a></nav></header><main id="main"><section class="page-title"><a class="back" href="projects.html">← All projects</a><p class="eyebrow">Electromechanical systems</p><h1>Electric Motor Fault Detection</h1><p class="intro">Developing a real-time motor fault detection system that combines Simulink and Simscape Multibody modeling, an experimental test bed, and vibration classification on an STM32 microcontroller.</p><div class="meta"><span>Ongoing senior capstone</span><span>Machine Learning & Code Lead</span></div><p class="tags">MATLAB · Simulink · Simscape Multibody · MATLAB Coder · STM32CubeIDE</p></section><div class="case-layout"><aside><p class="eyebrow">In this project</p><a href="#objective">Objective</a><a href="#contribution">My contribution</a><a href="#methodology">Methodology</a><a href="#results">Current work</a><a href="https://github.com/AriWB/electric-motor-fault-detection">Repository →</a></aside><article><section id="objective"><h2>Objective</h2><p>Use simulated and experimental vibration data to train and validate models that identify motor faults, with real-time classification on an STM32 microcontroller as the deployment goal.</p></section><section id="contribution">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering projects and research by Ariyeh Weissman-Bennett, a fourth-year Mechanical Engineering student at UMass Amherst."><title>Electric Motor Fault Detection | Ariyeh Weissman-Bennett</title><link rel="stylesheet" href="styles.css?v=3"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="index.html">AWB<span>Mechanical Engineering</span></a><nav aria-label="Main navigation"><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="index.html#skills">Skills</a><a href="ariyeh-weissman-bennett-resume.pdf">Resume →</a><a href="index.html#contact">Contact</a></nav></header><main id="main"><section class="page-title"><a class="back" href="projects.html">← All projects</a><p class="eyebrow">Electromechanical systems</p><h1>Electric Motor Fault Detection</h1><p class="intro">Developing a real-time motor fault detection system that combines Simulink and Simscape Multibody modeling, an experimental test bed, and vibration classification on an STM32 microcontroller.</p><div class="meta"><span>Ongoing senior capstone</span><span>Machine Learning & Code Lead</span></div><p class="tags">MATLAB · Simulink · Simscape Multibody · MATLAB Coder · STM32CubeIDE</p></section><div class="case-layout"><aside><p class="eyebrow">In this project</p><a href="#objective">Objective</a><a href="#contribution">My contribution</a><a href="#methodology">Methodology</a><a href="#signal-analysis">Signal analysis</a><a href="#results">Current work</a><a href="https://github.com/AriWB/electric-motor-fault-detection">Repository →</a></aside><article><section id="objective"><h2>Objective</h2><p>Use simulated and experimental vibration data to train and validate models that identify motor faults, with real-time classification on an STM32 microcontroller as the deployment goal.</p></section><section id="contribution">
 <h2>My contribution</h2>
 <p>I lead machine learning and software development and collaborate with teammates on the Simulink motor model and mechanical test bed.</p>
 <div class="contribution-grid">
@@ -16,7 +16,31 @@
 <li>Extract time-domain features such as RMS and kurtosis and frequency-domain features from the FFT. Use those features to train and evaluate classifiers in MATLAB.</li>
 <li>Generate C code with MATLAB Coder and integrate it into the STM32 firmware in STM32CubeIDE.</li>
 </ol>
-</section><section id="results">
+</section><section id="signal-analysis">
+<h2>Vibration signal analysis</h2>
+<figure style="margin: 0 0 2rem">
+  <h3>Extracted vibration features</h3>
+  <a href="capstone-extracted-features.webp" aria-label="View full-size plot: Extracted vibration features">
+    <img src="capstone-extracted-features.webp" alt="Six panels showing crest factor, RMS, kurtosis, dominant frequency, spectral centroid, and spectral entropy." width="1826" height="1075" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 6px">
+  </a>
+  <figcaption style="margin-top: 0.7rem">Time- and frequency-domain features illustrated using the X-axis signal from the Healthy H2 recording. <a href="capstone-extracted-features.webp" style="text-decoration: underline">View full size</a></figcaption>
+</figure>
+<figure style="margin: 0 0 2rem">
+  <h3>Triaxial vibration data</h3>
+  <a href="capstone-triaxial-vibration.png" aria-label="View full-size plot: Triaxial vibration data">
+    <img src="capstone-triaxial-vibration.png" alt="Three stacked plots showing two overlaid vibration traces per channel." width="1149" height="750" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 6px">
+  </a>
+  <figcaption style="margin-top: 0.7rem">Vibration amplitude over the first 500 samples for each of the three measurement channels. <a href="capstone-triaxial-vibration.png" style="text-decoration: underline">View full size</a></figcaption>
+</figure>
+<figure style="margin: 0 0 2rem">
+  <h3>FFT of healthy and faulty motor vibration</h3>
+  <a href="capstone-vibration-fft.webp" aria-label="View full-size plot: FFT of healthy and faulty motor vibration">
+    <img src="capstone-vibration-fft.webp" alt="Two panels comparing healthy and faulty motor vibration spectra from 0 to 500 Hz." width="1164" height="769" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 6px">
+  </a>
+  <figcaption style="margin-top: 0.7rem">Frequency spectra for the X, Y, and Z axes under healthy and faulty motor conditions. <a href="capstone-vibration-fft.webp" style="text-decoration: underline">View full size</a></figcaption>
+</figure>
+</section>
+<section id="results">
 <h2>Current work</h2>
 <p>The capstone is ongoing. We are bringing together the simulation, test bed, and embedded classifier so we can use experimental vibration data to assess the motor model and evaluate fault detection on the STM32.</p>
 </section></article></div></main><footer><span>Ariyeh Weissman-Bennett</span><span>UMass Amherst · Mechanical Engineering</span><a href="mailto:ariyeh18@gmail.com">Get in touch →</a></footer></body></html>
