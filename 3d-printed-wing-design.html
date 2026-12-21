@@ -1,2 +1,44 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering projects and research by Ariyeh Weissman-Bennett, a fourth-year Mechanical Engineering student at UMass Amherst."><title>3D-Printed Wing Design | Ariyeh Weissman-Bennett</title><link rel="stylesheet" href="styles.css?v=3"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="index.html">AWB<span>Mechanical Engineering</span></a><nav aria-label="Main navigation"><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="index.html#skills">Skills</a><a href="ariyeh-weissman-bennett-resume.pdf">Resume →</a><a href="index.html#contact">Contact</a></nav></header><main id="main"><section class="page-title"><a class="back" href="projects.html">← All projects</a><p class="eyebrow">Mechanical design & analysis</p><h1>3D-Printed Wing Design</h1><p class="intro">Comparing spar locations to balance stiffness, stress, and mass in a printed semi-wing.</p><div class="meta"><span>Design & fabrication</span><span>Team project contributor</span></div><p class="tags">CAD · Structural analysis · FDM printing</p></section><figure class="project-image"><img src="wing-built.jpg" alt="Final printed wing from the team report"><figcaption>Printed semi-wing · Team project report</figcaption></figure><div class="case-layout"><aside><p class="eyebrow">In this project</p><a href="#objective">Objective</a><a href="#contribution">My contribution</a><a href="#methodology">Methodology</a><a href="#results">Results & status</a><a href="https://github.com/AriWB/3d-printed-wing-design">Repository →</a></aside><article><section id="objective"><h2>Objective</h2><p>Design and fabricate a non-flying semi-wing while comparing three structural configurations: no spar, a spar at 25% chord, and a spar at 40% chord.</p></section><section id="contribution"><h2>My contribution</h2><p>I contributed as a member of the wing project team. The report is co-authored with Jude Boukarroum and Caleb Garverich; the design, analysis, and fabrication outcomes shown here are team results.</p></section><section id="methodology"><h2>Methodology</h2><ol><li>Use a NACA 2412 root airfoil transitioning to a NACA 0012 tip, with zero sweep and dihedral.</li><li>Analyze three configurations with a fixed root and wing self-weight.</li><li>Apply a total 5 N upward elliptical load over a 450 mm modeled semi-span at 25% chord.</li><li>Compare predicted displacement, twist, nominal stress, and mass.</li><li>Select the 25%-chord spar configuration and document the printed wing and fixture.</li></ol></section><section id="results"><h2>Results & current status</h2><p>The selected configuration predicted 0.645 mm tip displacement and 0.214 MPa maximum nominal stress. The report records approximately 10.5% lower displacement and 9.3% lower nominal stress than the no-spar configuration, with modeled mass increasing from 233.8 g to 244.5 g.</p><div class="table-wrap"><table><caption>Reported structural simulation comparison</caption><thead><tr><th scope="col">Metric</th><th scope="col">No spar</th><th scope="col">25% chord</th><th scope="col">40% chord</th></tr></thead><tbody><tr><th scope="row">Modeled mass (g)</th><td>233.8</td><td>244.5</td><td>244.5</td></tr><tr><th scope="row">Tip displacement (mm)</th><td>0.721</td><td>0.645</td><td>0.655</td></tr><tr><th scope="row">Tip twist (°)</th><td>0.0255</td><td>0.0249</td><td>0.0303</td></tr><tr><th scope="row">Max. nominal stress (MPa)</th><td>0.236</td><td>0.214</td><td>0.215</td></tr></tbody></table></div></section></article></div></main><footer><span>Ariyeh Weissman-Bennett</span><span>UMass Amherst · Mechanical Engineering</span><a href="mailto:ariyeh18@gmail.com">Get in touch →</a></footer></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering projects and research by Ariyeh Weissman-Bennett, a fourth-year Mechanical Engineering student at UMass Amherst."><title>3D-Printed Wing Design | Ariyeh Weissman-Bennett</title><link rel="stylesheet" href="styles.css?v=3"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="index.html">AWB<span>Mechanical Engineering</span></a><nav aria-label="Main navigation"><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="index.html#skills">Skills</a><a href="ariyeh-weissman-bennett-resume.pdf">Resume →</a><a href="index.html#contact">Contact</a></nav></header><main id="main" class="project-case">
+<style>
+  .project-case .case-layout { max-width: 920px; margin-inline: auto; }
+  .project-case article p { max-width: 72ch; }
+  .project-case .case-layout article section { padding-block: 2rem; }
+  .project-case figure { margin: 1.5rem 0 0; }
+  .project-case figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .project-case figcaption { margin-top: .65rem; color: var(--muted); font-size: .875rem; }
+  .project-case figcaption a { text-decoration: underline; }
+  .project-case .figure-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+  @media (max-width: 680px) {
+    .project-case .figure-pair { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+<section class="page-title"><a class="back" href="projects.html">← All projects</a><p class="eyebrow">Mechanical design & analysis</p><h1>3D-Printed Wing Design</h1><p class="intro">Our team used structural simulation to choose a spar location for a 3D-printed semi-wing, balancing tip deflection and twist against the mass of the reinforcement.</p><div class="meta"><span>Design & fabrication</span><span>Team project contributor</span></div><p class="tags">CAD · Structural analysis · FDM printing</p></section>
+<div class="case-layout">
+<aside aria-label="In this project">
+  <a href="#objective">Design question</a>
+  <a href="#contribution">My role</a>
+  <a href="#methodology">Simulation setup</a>
+  <a href="#results">Design tradeoff</a>
+</aside>
+<article>
+<section id="objective">
+  <h2>Design question</h2>
+  <p>We compared three versions of the same semi-wing: no spar, a spar at 25% chord, and a spar at 40% chord. The baseline showed how the wing would respond without reinforcement. Comparing the two spar locations at the same modeled mass isolated the effect of placement.</p>
+</section>
+<section id="contribution">
+  <h2>My role</h2>
+  <p>I contributed to the team project with Jude Boukarroum and Caleb Garverich. The structural comparison, selected configuration, and printed wing shown here are team outcomes.</p>
+</section>
+<section id="methodology">
+  <h2>Simulation setup</h2>
+  <p>The wing transitioned from a NACA 2412 root section to a NACA 0012 tip. We modeled a fixed root and included self-weight. Across the 450 mm semi-span, a 5 N upward elliptical load applied at 25% chord represented the spanwise lift distribution. We compared tip deflection, tip twist, nominal stress, and modeled mass under those same conditions.</p>
+</section>
+<section id="results">
+  <h2>Design tradeoff</h2>
+  <p>The quarter-chord spar gave the lowest predicted tip displacement at 0.645 mm, about 11% below the no-spar baseline, with about a 5% increase in modeled mass. Both spar locations had the same modeled mass. The 40%-chord option also reduced displacement, but its predicted tip twist was greater than the baseline. The team selected the quarter-chord configuration for fabrication.</p><div class="table-wrap"><table><caption>Reported structural simulation comparison</caption><thead><tr><th scope="col">Metric</th><th scope="col">No spar</th><th scope="col">25% chord</th><th scope="col">40% chord</th></tr></thead><tbody><tr><th scope="row">Modeled mass (g)</th><td>233.8</td><td>244.5</td><td>244.5</td></tr><tr><th scope="row">Tip displacement (mm)</th><td>0.721</td><td>0.645</td><td>0.655</td></tr><tr><th scope="row">Tip twist (°)</th><td>0.0255</td><td>0.0249</td><td>0.0303</td></tr><tr><th scope="row">Max. nominal stress (MPa)</th><td>0.236</td><td>0.214</td><td>0.215</td></tr></tbody></table></div><figure><a href="wing-built.jpg"><img src="wing-built.jpg" alt="Photograph of the team’s printed semi-wing" loading="lazy"></a><figcaption>Printed semi-wing from the team project. The table reports simulation predictions. <a href="wing-built.jpg">View full size</a></figcaption></figure>
+</section>
+<p><a href="https://github.com/AriWB/3d-printed-wing-design">View project repository →</a></p>
+</article>
+</div>
+</main><footer><span>Ariyeh Weissman-Bennett</span><span>UMass Amherst · Mechanical Engineering</span><a href="mailto:ariyeh18@gmail.com">Get in touch →</a></footer></body></html>
